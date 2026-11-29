@@ -1,0 +1,17 @@
+body { font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1d1d1f; background: #f6f7f7; margin: 0; }
+main { max-width: 560px; margin: 32px auto; background: #fff; padding: 28px 32px; border-radius: 14px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+h1 { margin: 0 0 6px; color: #1f7a6d; }
+h2 { font-size: 16px; margin-top: 28px; }
+.lead { color: #555; margin-top: 0; }
+fieldset.units { border: 0; padding: 0; margin: 16px 0; display: flex; gap: 18px; align-items: center; }
+fieldset.units legend { font-weight: 600; float: left; margin-right: 12px; }
+.field { display: grid; grid-template-columns: 150px 110px 1fr; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid #eee; }
+.field label { font-weight: 600; }
+.field input { font: inherit; padding: 6px 8px; border: 1px solid #ccc; border-radius: 8px; width: 100%; box-sizing: border-box; }
+.field input.invalid { border-color: #c62828; }
+.field .hint { color: #666; font-size: 13px; }
+.buttons { margin-top: 18px; display: flex; gap: 10px; align-items: center; }
+button { font: inherit; padding: 7px 16px; border-radius: 8px; border: 1px solid #ccc; background: #fafafa; cursor: pointer; }
+button.primary { background: #1f7a6d; border-color: #1f7a6d; color: #fff; }
+#status { color: #1a7f37; font-size: 14px; }
+#status.error { color: #c62828; }

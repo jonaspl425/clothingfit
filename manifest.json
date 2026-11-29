@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Fit Check",
+  "version": "0.1.0",
+  "description": "Click on a clothing page to see how a size will fit your saved measurements.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "background": { "service_worker": "src/background.js" },
+  "action": {
+    "default_title": "Fit Check: how will this fit me?",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "options_page": "src/options.html",
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+F" },
+      "description": "Check the fit on this page"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fit Check: my measurements</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>My measurements</h1>
+    <p class="lead">Fit Check compares these with a shop's size chart. They're saved only in this browser on this computer and never sent anywhere.</p>
+
+    <fieldset class="units">
+      <legend>Units</legend>
+      <label><input type="radio" name="unit" value="in" checked> Inches</label>
+      <label><input type="radio" name="unit" value="cm"> Centimetres</label>
+    </fieldset>
+
+    <form id="form">
+      <div id="fields"></div>
+      <div class="buttons">
+        <button type="submit" class="primary">Save</button>
+        <button type="button" id="clear">Clear all</button>
+        <span id="status" role="status"></span>
+      </div>
+    </form>
+
+    <h2>How to measure</h2>
+    <p>Use a soft tape measure over light clothing, snug but not tight. Leave out anything you don't know; Fit Check uses whatever you fill in.</p>
+  </main>
+  <script src="sizechart.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "fit-check-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that compares a shop's size chart with your measurements.",
+  "scripts": {
+    "test": "node test/run-tests.js",
+    "icons": "node tools/make-icons.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
