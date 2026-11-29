@@ -7,7 +7,7 @@ It only runs when you click the button. Your measurements are saved in Chrome on
 ## Try it in Chrome
 
 1. **Get the files.** On this repo's GitHub page, click the green **Code** button, then **Download ZIP**, and unzip it somewhere you'll keep it (for example your Documents folder).
-2. **Load it into Chrome.** Go to `chrome://extensions`, switch on **Developer mode** (top right), click **Load unpacked**, and pick the unzipped `fit-check-extension` folder (the one with `manifest.json` in it).
+2. **Load it into Chrome.** Go to `chrome://extensions`, switch on **Developer mode** (top right), click **Load unpacked**, and pick the unzipped folder (the one with `manifest.json` in it).
 3. **Save your measurements.** A "My measurements" page opens by itself the first time. Pick inches or centimetres, fill in what you know, and click **Save**. To get back to it later, right-click the Fit Check icon and choose **Options**.
 4. **Check a fit.** Open a clothing product page, open its "Size guide" if it has one, then click the Fit Check icon (pin it from the puzzle-piece menu so it stays in the toolbar). You can also press **Alt+Shift+F**.
 
